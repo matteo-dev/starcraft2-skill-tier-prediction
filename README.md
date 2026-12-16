@@ -50,7 +50,7 @@ cd starcraft2-skill-tier-prediction
 
 ### 2. Install dependencies
 ```bash
-pip install streamlit pandas numpy matplotlib seaborn scikit-learn
+pip install -r requirements.txt
 ```
 
 ### 3. Run the Streamlit dashboard
