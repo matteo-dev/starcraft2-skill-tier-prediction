@@ -56,7 +56,7 @@ pip install -r requirements.txt
 ### 3. Run the Streamlit dashboard
 Place `skillcraft.csv` in the root directory (or upload it directly via the sidebar in the app) and run:
 ```bash
-streamlit run app-v2.py
+streamlit run app.py
 ```
 
 ---
@@ -64,7 +64,7 @@ streamlit run app-v2.py
 ## Repository Structure
 
 ```text
-├── app-v2.py          # Interactive Streamlit application (EDA, evaluation & real-time simulator)
+├── app.py          # Interactive Streamlit application (EDA, evaluation & real-time simulator)
 ├── skillcraft.csv     # StarCraft II SkillCraft1 Master Table dataset (optional local placement)
 └── README.md          # Project documentation
 ```
