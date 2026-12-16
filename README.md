@@ -44,7 +44,7 @@ Predicting **Diamond+ competitive league placement (`LeagueIndex >= 5`)** in *St
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/starcraft2-skill-tier-prediction.git
+git clone https://github.com/matteo-dev/starcraft2-skill-tier-prediction.git
 cd starcraft2-skill-tier-prediction
 ```
 
